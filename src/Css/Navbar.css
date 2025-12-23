@@ -1,0 +1,102 @@
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #fff;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width:120px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar-center {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar-center a {
+  text-decoration: none;
+  color: #3952e0;
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar-center a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #5e35b1;
+  border-radius: 2px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-btn {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: 1px solid #999;
+  background: transparent;
+  cursor: pointer;
+}
+
+.cart {
+  position: relative;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #1976d2;
+  color: #fff;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.navbar-center a:hover {
+
+  color: #1976d2;
+   transform: scale(1.1);
+}
+.cart:hover {
+  color: #1a0343;
+   transform: scale(1.1);
+}
+.login-btn:hover {
+  background: #1976d2;
+  color: #fff;
+   transform: scale(1.1);
+}
+.logo-text:hover {
+  color: #1976d2;
+   transform: scale(1.1);
+}
+.logo-name{
+    text-decoration: none;
+    color: black;
+}
